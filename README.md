@@ -2,7 +2,7 @@
 
 [Watch or download the 6-minute 38-second demo](https://raw.githubusercontent.com/Rahul984-cpu/Harvey-Local/main/evidence/Harvey-Local.webm) · [Acceptance results](evidence/offline.json) · [Technical notes](VERIFICATION.md)
 
-The GitHub video is a 2 fps copy of the complete browser recording. To recover the original at full frame rate, run `python evidence/restore_video.py` after cloning. It joins the nine binary parts and verifies the original SHA-256 checksum. The demo shows application-level network isolation. Physical disconnection remains unverified.
+The GitHub video is a 2 fps copy of the complete browser recording. To recover the original at full frame rate, run `python evidence/restore_video.py` after cloning. It joins the nine binary parts and verifies the original SHA-256 checksum. The demo shows application-level network isolation. A separate [Windows offline test](evidence/physical-offline.json) passed on 31 December 2026. Both products completed all eight stages. Across 106 samples over 112 seconds, Wi-Fi was down and no other monitored IP connection was active. The monitor excludes loopback and the WSL virtual switch.
 
 A single-user React and FastAPI workspace for qualifying prospects against different products. Campaigns, source text, model outputs, fit scores and inference traces stay in SQLite. Two fictional campaigns demonstrate different products and buyer signals.
 

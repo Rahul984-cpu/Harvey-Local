@@ -1,0 +1,886 @@
+{
+  "passed": true,
+  "monitor": "Windows adapter samples, excluding loopback and WSL virtual switch",
+  "samples": [
+    {
+      "utc": "2026-12-31T10:13:25.901254+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:26.982878+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:28.044610+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:29.100778+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:30.157384+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:31.209204+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:32.268122+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:33.349723+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:34.513384+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:35.607678+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:36.707213+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:37.837789+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:38.947858+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:40.038795+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:41.143342+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:42.244656+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:43.347581+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:44.445719+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:45.538075+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:46.640657+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:47.734959+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:48.834909+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:49.939198+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:51.034623+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:52.137563+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:53.203784+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:54.306304+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:55.417839+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:56.522367+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:57.561751+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:58.625742+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:13:59.682390+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:00.733670+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:01.786020+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:02.853722+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:03.907588+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:04.947702+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:05.992790+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:07.033174+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:08.099659+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:09.156300+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:10.207190+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:11.250031+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:12.299160+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:13.332942+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:14.384478+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:15.444126+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:16.493498+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:17.537684+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:18.577414+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:19.617920+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:20.673811+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:21.724464+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:22.759579+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:23.820861+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:24.863889+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:25.925564+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:26.973501+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:28.020545+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:29.119889+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:30.233618+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:31.294512+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:32.402601+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:33.508301+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:34.619171+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:35.674755+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:36.782778+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:37.882022+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:38.940157+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:40.001477+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:41.102655+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:42.200122+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:43.302767+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:44.406699+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:45.465401+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:46.570236+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:47.666594+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:48.724395+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:49.835145+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:50.910757+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:51.996998+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:53.054984+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:54.155437+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:55.218098+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:56.349929+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:57.412187+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:58.510082+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:14:59.612927+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:00.724225+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:01.783705+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:02.889416+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:03.943992+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:05.003341+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:06.055534+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:07.162443+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:08.258884+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:09.360937+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:10.458031+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:11.520109+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:12.638009+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:13.741895+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:14.854263+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:15.959760+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:17.012096+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:18.051003+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    },
+    {
+      "utc": "2026-12-31T10:15:18.083393+00:00",
+      "wifi_detected": true,
+      "wifi_up": false,
+      "other_or_active_links": 0
+    }
+  ],
+  "acceptance": {
+    "test": "Python process loopback-only acceptance",
+    "passed": true,
+    "runs": [
+      {
+        "expected_reply": "interested",
+        "passed": true,
+        "job": {
+          "id": 1,
+          "snapshot": {
+            "company": "Fieldnote Systems",
+            "notes": "Fictional seller for the demonstration. Fieldnote builds operations software for regional service businesses.",
+            "product": "Dispatch Board",
+            "offer": "Route scheduling and technician assignment for field-service dispatchers.",
+            "prospect": "Northline Service",
+            "source": "Fictional prospect briefing, supplied locally",
+            "evidence": "Northline Service is opening two service depots this quarter. Its operations team currently assigns technicians in a spreadsheet. Dispatchers report that schedule changes take an hour to reconcile.",
+            "reply": "Could you show our dispatch lead how rescheduling works next Thursday?"
+          },
+          "status": "complete",
+          "results": {
+            "Business profile": {
+              "summary": "The seller, Fieldnote Systems, builds operations software for regional service businesses. The value proposition is route scheduling and technician assignment for field-service dispatchers."
+            },
+            "Ideal customer": {
+              "buyer": "A regional service business that operates multiple locations and requires efficient route scheduling and technician assignment for field-service dispatchers.",
+              "fit": "A decision maker who is responsible for purchasing and implementing the operations software for the regional service business.",
+              "disqualifier": "A small business that does not require the advanced route scheduling and technician assignment features of the Dispatch Board."
+            },
+            "Prospect research": {
+              "finding": "Northline Service is experiencing operational inefficiencies.",
+              "quote": "Its operations team currently assigns technicians in a spreadsheet."
+            },
+            "Buying signal": {
+              "signal": "emerging",
+              "reason": "Evidence of a possible need, with no verified procurement action. Its operations team currently assigns technicians in a spreadsheet."
+            },
+            "Problem statement": {
+              "hypothesis": "The operational bottleneck of manually assigning technicians in a spreadsheet could lead to delays in schedule changes, potentially impacting dispatchers' productivity and overall service efficiency."
+            },
+            "Qualification": {
+              "score": 75,
+              "reason": "The evidence suggests that Northline Service is currently using a spreadsheet to assign technicians, which is causing delays in schedule changes. This operational inefficiency could lead to delays in schedule changes, impacting dispatchers' productivity and overall service efficiency. The uncertainty is that the evidence is not strong enough to confirm a need for a new product, but it is emerging and could be a potential issue."
+            },
+            "Outreach draft": {
+              "subject": "Introducing the Dispatch Board",
+              "body": "Hi Northline Service team,\n\nOne detail stood out in my research. \"Its operations team currently assigns technicians in a spreadsheet.\"\n\nDispatch Board offers the following capability. Route scheduling and technician assignment for field-service dispatchers.\n\nWould you like to see how the Dispatch Board can streamline your route scheduling and technician assignment for field-service dispatchers?\n\nBest,\nFieldnote Systems"
+            },
+            "Reply classification": {
+              "intent": "interested",
+              "next_step": "schedule a follow-up meeting or demo"
+            }
+          },
+          "logs": [
+            {
+              "stage": "Business profile",
+              "model": "qwen2.5:1.5b",
+              "endpoint": "127.0.0.1:11574/api/chat",
+              "tokens": 40,
+              "seconds": 23.95,
+              "attempts": 2
+            },
+            {
+              "stage": "Ideal customer",
+              "model": "qwen2.5:1.5b",
+              "endpoint": "127.0.0.1:11574/api/chat",
+              "tokens": 81,
+              "seconds": 4.59,
+              "attempts": 1
+            },
+            {
+              "stage": "Prospect research",
+              "model": "qwen2.5:1.5b",
+              "endpoint": "127.0.0.1:11574/api/chat",
+              "tokens": 33,
+              "seconds": 2.23,
+              "attempts": 1
+            },
+            {
+              "stage": "Buying signal",
+              "model": "qwen2.5:1.5b",
+              "endpoint": "127.0.0.1:11574/api/chat",
+              "tokens": 65,
+              "seconds": 4.36,
+              "attempts": 1
+            },
+            {
+              "stage": "Problem statement",
+              "model": "qwen2.5:1.5b",
+              "endpoint": "127.0.0.1:11574/api/chat",
+              "tokens": 39,
+              "seconds": 3.19,
+              "attempts": 1
+            },
+            {
+              "stage": "Qualification",
+              "model": "qwen2.5:1.5b",
+              "endpoint": "127.0.0.1:11574/api/chat",
+              "tokens": 92,
+              "seconds": 6.28,
+              "attempts": 1
+            },
+            {
+              "stage": "Outreach draft",
+              "model": "qwen2.5:1.5b",
+              "endpoint": "127.0.0.1:11574/api/chat",
+              "tokens": 57,
+              "seconds": 3.49,
+              "attempts": 1
+            },
+            {
+              "stage": "Reply classification",
+              "model": "qwen2.5:1.5b",
+              "endpoint": "127.0.0.1:11574/api/chat",
+              "tokens": 24,
+              "seconds": 2.14,
+              "attempts": 1
+            }
+          ],
+          "error": "",
+          "created": "2026-12-31 10:13:28"
+        }
+      },
+      {
+        "expected_reply": "later",
+        "passed": true,
+        "job": {
+          "id": 2,
+          "snapshot": {
+            "company": "Fieldnote Systems",
+            "notes": "Fictional seller for the demonstration. Fieldnote builds operations software for regional service businesses.",
+            "product": "Ledger Match",
+            "offer": "Reconciles invoices and purchase orders for finance teams.",
+            "prospect": "Alder Supply",
+            "source": "Fictional procurement interview, supplied locally",
+            "evidence": "Alder Supply processes roughly four hundred invoices a month. The finance manager said duplicate purchase orders delay month-end close. A pilot budget will be discussed after the next board meeting.",
+            "reply": "Our budget is frozen until April. Please check back then."
+          },
+          "status": "complete",
+          "results": {
+            "Business profile": {
+              "summary": "Fieldnote Systems is a fictional company that builds operations software for regional service businesses. The company's primary product is Ledger Match, which reconciles invoices and purchase orders for finance teams."
+            },
+            "Ideal customer": {
+              "buyer": "Finance team",
+              "fit": "Finance team",
+              "disqualifier": "Regional service businesses"
+            },
+            "Prospect research": {
+              "finding": "Alder Supply faces delays due to duplicate purchase orders, which could impact the month-end close.",
+              "quote": "The finance manager said duplicate purchase orders delay month-end close."
+            },
+            "Buying signal": {
+              "signal": "emerging",
+              "reason": "Evidence of a possible need, with no verified procurement action. The finance manager said duplicate purchase orders delay month-end close."
+            },
+            "Problem statement": {
+              "hypothesis": "Duplicate purchase orders could cause delays in the month-end close process, impacting the finance team's efficiency and potentially leading to financial discrepancies."
+            },
+            "Qualification": {
+              "score": 85,
+              "reason": "The finance manager mentioned that duplicate purchase orders delay the month-end close, which is a significant issue for the finance team. The evidence of a possible need and the finance manager's statement support this hypothesis. However, the uncertainty arises from the lack of verified procurement action and the need for a pilot budget to be discussed after the next board meeting. This suggests that the issue is not yet fully addressed, and further investigation is needed to confirm the impact and feasibility of the solution."
+            },
+            "Outreach draft": {
+              "subject": "Ledger Match for Finance Teams",
+              "body": "Hi Alder Supply team,\n\nOne detail stood out in my research. \"The finance manager said duplicate purchase orders delay month-end close.\"\n\nLedger Match offers the following capability. Reconciles invoices and purchase orders for finance teams.\n\nWould you like to see how Ledger Match can help streamline your finance processes?\n\nBest,\nFieldnote Systems"
+            },
+            "Reply classification": {
+              "intent": "later",
+              "next_step": "Respect the request and schedule a follow-up at a later date."
+            }
+          },
+          "logs": [
+            {
+              "stage": "Business profile",
+              "model": "qwen2.5:1.5b",
+              "endpoint": "127.0.0.1:11574/api/chat",
+              "tokens": 46,
+              "seconds": 2.41,
+              "attempts": 1
+            },
+            {
+              "stage": "Ideal customer",
+              "model": "qwen2.5:1.5b",
+              "endpoint": "127.0.0.1:11574/api/chat",
+              "tokens": 30,
+              "seconds": 1.94,
+              "attempts": 1
+            },
+            {
+              "stage": "Prospect research",
+              "model": "qwen2.5:1.5b",
+              "endpoint": "127.0.0.1:11574/api/chat",
+              "tokens": 45,
+              "seconds": 2.66,
+              "attempts": 1
+            },
+            {
+              "stage": "Buying signal",
+              "model": "qwen2.5:1.5b",
+              "endpoint": "127.0.0.1:11574/api/chat",
+              "tokens": 50,
+              "seconds": 3.61,
+              "attempts": 1
+            },
+            {
+              "stage": "Problem statement",
+              "model": "qwen2.5:1.5b",
+              "endpoint": "127.0.0.1:11574/api/chat",
+              "tokens": 36,
+              "seconds": 3.34,
+              "attempts": 1
+            },
+            {
+              "stage": "Qualification",
+              "model": "qwen2.5:1.5b",
+              "endpoint": "127.0.0.1:11574/api/chat",
+              "tokens": 107,
+              "seconds": 6.47,
+              "attempts": 1
+            },
+            {
+              "stage": "Outreach draft",
+              "model": "qwen2.5:1.5b",
+              "endpoint": "127.0.0.1:11574/api/chat",
+              "tokens": 52,
+              "seconds": 3.06,
+              "attempts": 1
+            },
+            {
+              "stage": "Reply classification",
+              "model": "qwen2.5:1.5b",
+              "endpoint": "127.0.0.1:11574/api/chat",
+              "tokens": 30,
+              "seconds": 1.98,
+              "attempts": 1
+            }
+          ],
+          "error": "",
+          "created": "2026-12-31 10:14:50"
+        }
+      }
+    ]
+  }
+}
