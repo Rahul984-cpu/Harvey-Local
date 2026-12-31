@@ -1,5 +1,9 @@
 # Harvey Local Sales Desk
 
+[Watch or download the 6-minute 38-second demo](https://raw.githubusercontent.com/Rahul984-cpu/Harvey-Local/main/evidence/Harvey-Local.webm) · [Acceptance results](evidence/offline.json) · [Technical notes](VERIFICATION.md)
+
+The GitHub video is a 2 fps copy of the complete browser recording. To recover the original at full frame rate, run `python evidence/restore_video.py` after cloning. It joins the nine binary parts and verifies the original SHA-256 checksum. The demo shows application-level network isolation. Physical disconnection remains unverified.
+
 A single-user React and FastAPI workspace for qualifying prospects against different products. Campaigns, source text, model outputs, fit scores and inference traces stay in SQLite. Two fictional campaigns demonstrate different products and buyer signals.
 
 ## Install on Windows
