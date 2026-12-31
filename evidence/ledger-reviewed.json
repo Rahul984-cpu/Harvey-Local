@@ -1,0 +1,115 @@
+{
+  "id": 2,
+  "snapshot": {
+    "company": "Fieldnote Systems",
+    "notes": "Fictional seller for the demonstration. Fieldnote builds operations software for regional service businesses.",
+    "product": "Ledger Match",
+    "offer": "Reconciles invoices and purchase orders for finance teams.",
+    "prospect": "Alder Supply",
+    "source": "Fictional procurement interview, supplied locally",
+    "evidence": "Alder Supply processes roughly four hundred invoices a month. The finance manager said duplicate purchase orders delay month-end close. A pilot budget will be discussed after the next board meeting.",
+    "reply": "Our budget is frozen until April. Please check back then."
+  },
+  "status": "complete",
+  "results": {
+    "Business profile": {
+      "summary": "Fieldnote Systems is a fictional company that builds operations software for regional service businesses. The company's primary product is Ledger Match, which reconciles invoices and purchase orders for finance teams. The seller's value proposition is not explicitly stated in the provided information."
+    },
+    "Ideal customer": {
+      "buyer": "Finance team",
+      "fit": "Finance team",
+      "disqualifier": "Regional service businesses"
+    },
+    "Prospect research": {
+      "finding": "Alder Supply's finance manager mentioned duplicate purchase orders delay the month-end close, and a pilot budget will be discussed after the next board meeting.",
+      "quote": "The finance manager said duplicate purchase orders delay month-end close."
+    },
+    "Buying signal": {
+      "signal": "emerging",
+      "reason": "Evidence of a possible need, with no verified procurement action. The finance manager said duplicate purchase orders delay month-end close."
+    },
+    "Problem statement": {
+      "hypothesis": "Duplicate purchase orders delay month-end close, potentially impacting the finance team's ability to reconcile invoices and purchase orders in a timely manner."
+    },
+    "Qualification": {
+      "score": 85,
+      "reason": "The finance manager mentioned duplicate purchase orders delay the month-end close, and Alder Supply processes roughly four hundred invoices a month. This suggests a potential issue with duplicate purchase orders affecting the finance team's ability to reconcile invoices and purchase orders in a timely manner. The evidence is strong, but not conclusive, as there is no verified procurement action. The uncertainty is moderate, as the evidence is not overwhelming but still indicates a possible need for improvement."
+    },
+    "Outreach draft": {
+      "subject": "Ledger Match for Finance Teams",
+      "body": "Hi Alder Supply team,\n\nOne detail stood out in my research. \"The finance manager said duplicate purchase orders delay month-end close.\"\n\nLedger Match offers the following capability. Reconciles invoices and purchase orders for finance teams.\n\nWould you like to see how Ledger Match can help streamline your finance processes?\n\nBest,\nFieldnote Systems"
+    },
+    "Reply classification": {
+      "intent": "later",
+      "next_step": "Follow up with the prospect to reschedule the contact preference"
+    }
+  },
+  "logs": [
+    {
+      "stage": "Business profile",
+      "model": "qwen2.5:1.5b",
+      "endpoint": "127.0.0.1:11574/api/chat",
+      "tokens": 60,
+      "seconds": 4.38,
+      "attempts": 1
+    },
+    {
+      "stage": "Ideal customer",
+      "model": "qwen2.5:1.5b",
+      "endpoint": "127.0.0.1:11574/api/chat",
+      "tokens": 30,
+      "seconds": 2.49,
+      "attempts": 1
+    },
+    {
+      "stage": "Prospect research",
+      "model": "qwen2.5:1.5b",
+      "endpoint": "127.0.0.1:11574/api/chat",
+      "tokens": 55,
+      "seconds": 3.78,
+      "attempts": 1
+    },
+    {
+      "stage": "Buying signal",
+      "model": "qwen2.5:1.5b",
+      "endpoint": "127.0.0.1:11574/api/chat",
+      "tokens": 110,
+      "seconds": 8.48,
+      "attempts": 1
+    },
+    {
+      "stage": "Problem statement",
+      "model": "qwen2.5:1.5b",
+      "endpoint": "127.0.0.1:11574/api/chat",
+      "tokens": 36,
+      "seconds": 3.78,
+      "attempts": 1
+    },
+    {
+      "stage": "Qualification",
+      "model": "qwen2.5:1.5b",
+      "endpoint": "127.0.0.1:11574/api/chat",
+      "tokens": 104,
+      "seconds": 7.72,
+      "attempts": 1
+    },
+    {
+      "stage": "Outreach draft",
+      "model": "qwen2.5:1.5b",
+      "endpoint": "127.0.0.1:11574/api/chat",
+      "tokens": 52,
+      "seconds": 3.14,
+      "attempts": 1
+    },
+    {
+      "stage": "Reply classification",
+      "model": "qwen2.5:1.5b",
+      "endpoint": "127.0.0.1:11574/api/chat",
+      "tokens": 28,
+      "seconds": 2.01,
+      "attempts": 1
+    }
+  ],
+  "error": "",
+  "created": "2026-12-31 09:18:40"
+}

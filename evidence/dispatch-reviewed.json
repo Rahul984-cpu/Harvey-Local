@@ -1,0 +1,115 @@
+{
+  "id": 1,
+  "snapshot": {
+    "company": "Fieldnote Systems",
+    "notes": "Fictional seller for the demonstration. Fieldnote builds operations software for regional service businesses.",
+    "product": "Dispatch Board",
+    "offer": "Route scheduling and technician assignment for field-service dispatchers.",
+    "prospect": "Northline Service",
+    "source": "Fictional prospect briefing, supplied locally",
+    "evidence": "Northline Service is opening two service depots this quarter. Its operations team currently assigns technicians in a spreadsheet. Dispatchers report that schedule changes take an hour to reconcile.",
+    "reply": "Could you show our dispatch lead how rescheduling works next Thursday?"
+  },
+  "status": "complete",
+  "results": {
+    "Business profile": {
+      "summary": "Fieldnote Systems is a fictional seller offering operations software for regional service businesses. The company's primary product is a Dispatch Board, which provides route scheduling and technician assignment for field-service dispatchers."
+    },
+    "Ideal customer": {
+      "buyer": "A regional service business owner or manager",
+      "fit": "A field-service dispatcher or technician manager",
+      "disqualifier": "A company that primarily uses digital communication tools for internal business operations"
+    },
+    "Prospect research": {
+      "finding": "Northline Service is experiencing operational inefficiencies.",
+      "quote": "Its operations team currently assigns technicians in a spreadsheet."
+    },
+    "Buying signal": {
+      "signal": "emerging",
+      "reason": "Evidence of a possible need, with no verified procurement action. Its operations team currently assigns technicians in a spreadsheet."
+    },
+    "Problem statement": {
+      "hypothesis": "The operational bottleneck of assigning technicians in a spreadsheet could lead to delays in schedule changes, potentially impacting the efficiency and accuracy of route scheduling and technician assignment for field-service dispatchers."
+    },
+    "Qualification": {
+      "score": 85,
+      "reason": "The evidence suggests that Northline Service is currently using a spreadsheet to assign technicians, which is inefficient and time-consuming. This could lead to delays in schedule changes, impacting the efficiency and accuracy of route scheduling and technician assignment for field-service dispatchers. The opening of two service depots this quarter is also a potential factor that could increase the workload and operational challenges. However, the evidence is not strong enough to conclude that the product fit is perfect, as there is no verified procurement action. The uncertainty lies in the potential impact of the opening of depots and the possibility of other operational challenges that could arise."
+    },
+    "Outreach draft": {
+      "subject": "Introducing the Dispatch Board for Northline Service",
+      "body": "Hi Northline Service team,\n\nOne detail stood out in my research. \"Northline Service is opening two service depots this quarter.\"\n\nDispatch Board offers the following capability. Route scheduling and technician assignment for field-service dispatchers.\n\nWould you like to see how the Dispatch Board can streamline your route scheduling and technician assignment for field-service dispatchers?\n\nBest,\nFieldnote Systems"
+    },
+    "Reply classification": {
+      "intent": "interested",
+      "next_step": "schedule a meeting or demo"
+    }
+  },
+  "logs": [
+    {
+      "stage": "Business profile",
+      "model": "qwen2.5:1.5b",
+      "endpoint": "127.0.0.1:11574/api/chat",
+      "tokens": 48,
+      "seconds": 3.03,
+      "attempts": 1
+    },
+    {
+      "stage": "Ideal customer",
+      "model": "qwen2.5:1.5b",
+      "endpoint": "127.0.0.1:11574/api/chat",
+      "tokens": 49,
+      "seconds": 7.41,
+      "attempts": 1
+    },
+    {
+      "stage": "Prospect research",
+      "model": "qwen2.5:1.5b",
+      "endpoint": "127.0.0.1:11574/api/chat",
+      "tokens": 33,
+      "seconds": 3.58,
+      "attempts": 1
+    },
+    {
+      "stage": "Buying signal",
+      "model": "qwen2.5:1.5b",
+      "endpoint": "127.0.0.1:11574/api/chat",
+      "tokens": 84,
+      "seconds": 12.31,
+      "attempts": 1
+    },
+    {
+      "stage": "Problem statement",
+      "model": "qwen2.5:1.5b",
+      "endpoint": "127.0.0.1:11574/api/chat",
+      "tokens": 45,
+      "seconds": 8.3,
+      "attempts": 1
+    },
+    {
+      "stage": "Qualification",
+      "model": "qwen2.5:1.5b",
+      "endpoint": "127.0.0.1:11574/api/chat",
+      "tokens": 137,
+      "seconds": 14.44,
+      "attempts": 1
+    },
+    {
+      "stage": "Outreach draft",
+      "model": "qwen2.5:1.5b",
+      "endpoint": "127.0.0.1:11574/api/chat",
+      "tokens": 63,
+      "seconds": 6.28,
+      "attempts": 1
+    },
+    {
+      "stage": "Reply classification",
+      "model": "qwen2.5:1.5b",
+      "endpoint": "127.0.0.1:11574/api/chat",
+      "tokens": 22,
+      "seconds": 2.81,
+      "attempts": 1
+    }
+  ],
+  "error": "",
+  "created": "2026-12-31 09:14:49"
+}

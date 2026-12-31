@@ -1,0 +1,15 @@
+test_html_import (test_desk.DeskTest.test_html_import) ... ok
+test_local_assets_and_validation (test_desk.DeskTest.test_local_assets_and_validation) ... ok
+test_offline_queue_and_resume (test_desk.DeskTest.test_offline_queue_and_resume) ... ok
+test_contact_preferences (test_desk.WorkflowChecks.test_contact_preferences) ... ok
+test_email_direction (test_desk.WorkflowChecks.test_email_direction) ... ok
+test_invalid_outputs_are_not_saved (test_desk.WorkflowChecks.test_invalid_outputs_are_not_saved) ... ok
+test_offline_guard (test_desk.WorkflowChecks.test_offline_guard) ... ok
+test_optout_overrides_unsafe_suggestion (test_desk.WorkflowChecks.test_optout_overrides_unsafe_suggestion) ... ok
+test_signal_requires_procurement_evidence (test_desk.WorkflowChecks.test_signal_requires_procurement_evidence) ... ok
+test_unlisted_model_never_connects (test_desk.WorkflowChecks.test_unlisted_model_never_connects) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.627s
+
+OK

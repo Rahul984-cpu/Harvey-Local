@@ -1,0 +1,11 @@
+{
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "cores": 16,
+  "ram_gib": 15.8,
+  "available_gib": 2.9,
+  "gpu": "NVIDIA GeForce RTX 2050, 4096",
+  "model": "qwen2.5:1.5b",
+  "recommended": "qwen2.5:1.5b",
+  "status": "Ready",
+  "network_mode": "Application restricted to loopback"
+}
